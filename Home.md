@@ -1,4 +1,4 @@
-# Сборка для WebApi
+# Сборка WebApi
 1.	Сбор изменений из VCS
 _git clone https://github.com/vyacheslav-skvortsov/ExnessTask %WorkingDir% _
 2.	Восстановление nuget пакетов
